@@ -1,0 +1,28 @@
+:root { --grid: ; }                 /* The board has 19x19 intersections */
+* { box-sizing: border-box; }         /* Predictable sizing for layout */
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  margin: 0; color: #222; background: #fafafa;  /* Clean neutral theme */
+}
+header { padding: 16px; background: #fff; border-bottom: 1px solid #eee; }
+main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.controls {
+  display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px;
+}
+.controls button {
+  padding: 8px 12px; border-radius: 12px; border: 1px solid #ddd; background: #fff; cursor: pointer;
+}
+.controls button:hover { background: #f3f3f3; }
+.controls .zoom { margin-left: auto; font-size: 14px; }
+.status { display: flex; gap: 16px; align-items: center; margin: 8px 0 16px; min-height: 24px; }
+
+.board-wrap {
+  display: grid; place-items: center;
+  background: #e7d7b5;              /* wood-ish surround */
+  border: 1px solid #b59a6b; border-radius: 8px; padding: 8px;
+}
+#board {
+  background: #f5e6c8;              /* lighter wood for the board itself */
+  touch-action: manipulation;       /* nicer touch/trackpad behavior */
+  border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+}

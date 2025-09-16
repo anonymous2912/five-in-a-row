@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Five in a Row </title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Five in a Row </h1>
+    <p>Board: 19x19 · Black plays first. Get five in a row horizontally, vertically, or diagonally.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="vsAI">Play vs AI</button>
+      <button id="vsPlayer">Play vs Player</button>
+      <button id="reset">Reset</button>
+      <button id="newGameBtn" style="display:none;">New Game</button>
+      
+    <!-- Disabled for now -->
+      <label class="zoom" style="display:none;">Zoom:
+        <input id="zoom" type="range" min="28" max="46" value="36" style="display:none;"/>
+      </label>
+    </section>
+
+    <section class="status">
+      <div id="status">Choose a mode to begin.</div>
+      <div id="turn"></div>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="board" width="800" height="800" aria-label="Five in a row board" role="img"></canvas>
+    </section>
+  </main>
+
+  <script src="/client.js" defer></script>
+</body>
+</html>
